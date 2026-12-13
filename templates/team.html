@@ -41,16 +41,14 @@
 
             {% if session.get("role") == "Admin" and member.role == "Member" %}
             <form method="POST"
-                  action="{{ url_for('delete_member', user_id=member.id) }}"
-                  onsubmit="return confirm('Bu üzvü silmək istədiyinə əminsən?');">
+      action="{{ url_for('delete_member', user_id=member.id) }}">
 
-                <input type="hidden" name="_csrf"
-                       value="{{ csrf_token() }}">
+    <input type="hidden" name="_csrf" value="{{ csrf_token() }}">
 
-                <button type="submit" class="btn btn-danger">
-                    Delete
-                </button>
-            </form>
+    <button type="submit" class="btn btn-danger">
+        Delete
+    </button>
+</form>
             {% endif %}
         </div>
         {% endfor %}
