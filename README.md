@@ -79,7 +79,7 @@ TaskFlow/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/nurayelsever1-ctrl/TaskFlow.git
+git clone https://github.com/FerzaliNuray/TaskFlow.git
 ```
 
 ### 2. Navigate to the project directory
@@ -188,4 +188,4 @@ The Flask development server should not be exposed directly to the public intern
 **Database:** SQLite  
 **Focus:** Task Management and Web Application Security
 
-**Developed as a four-person educational project.**
+**Developed as a four-person educational project.**s
